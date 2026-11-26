@@ -61,7 +61,7 @@ A repository belongs to one of three tiers. The tier is recorded in the register
 Rules:
 
 - The Git host is not the backup. Local Git plus a verified computer backup is the redundancy for local-tier work.
-- A repository that deploys from a hosting service that runs its own Git (rather than from the Git host) is local tier; record the host in the register.
+- A site that deploys from a hosting service's own Git host, rather than from the main Git host, is private tier; its remote is that service. Record the service in the register.
 - Moving a repository to a lower tier does not delete its remote. Deleting a remote repository is its own decision, made by the owner for that repository.
 - Never put a secret in a repository of any tier.
 
@@ -155,7 +155,7 @@ The intake process (PRC-ENG-001) and the project setup checklist carry these ste
 | `git-in-synced-folder` | A repository inside a folder the register marks `no_git`, such as synced storage |
 | `unreadable` | Git could not read the repository |
 
-Folders listed under `local_only` in the register, such as employer and personal code, are treated as local tier by decision.
+Folders listed under `local_only` in the register, such as employer and personal code, are treated as local tier by decision. A repository with its own register entry keeps that entry's tier, even inside a `local_only` folder.
 
 The check is read-only. It never fetches, so behind counts are as of each repository's last fetch. It exits 0 when there are no differences, 1 when there are, and 2 when it cannot run.
 

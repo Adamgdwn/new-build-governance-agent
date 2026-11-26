@@ -106,6 +106,8 @@ class ScanAndCompareTests(unittest.TestCase):
         add_pushed_remote(local, self.root.parent / "local-thing.git")
         make_repo(self.root / "stray")  # not registered
         make_repo(self.root / "08. Personal" / "game")  # local by decision
+        hosted = make_repo(self.root / "08. Personal" / "hosted-site")  # explicit entry wins
+        add_pushed_remote(hosted, self.root.parent / "hosted-site.git")
 
         register = workspace_check.Register(
             repos={
@@ -113,6 +115,7 @@ class ScanAndCompareTests(unittest.TestCase):
                 "deploys": "private",
                 "local-thing": "local",
                 "gone": "public",
+                "08. Personal/hosted-site": "private",
             },
             local_only=["08. Personal"],
         )

@@ -193,8 +193,10 @@ def compare(states: list[RepoState], register: Register) -> list[Finding]:
         if state.error:
             findings.append(Finding("unreadable", state.path, state.error))
             continue
-        local_by_decision = _under(state.path, register.local_only)
-        tier = "local" if local_by_decision else register.repos.get(state.path)
+        # An explicit entry wins over a local-only folder it sits in.
+        tier = register.repos.get(state.path)
+        if tier is None and _under(state.path, register.local_only):
+            tier = "local"
         if tier is None:
             findings.append(Finding("not-in-register", state.path, "add it to the register"))
         elif tier == "local" and state.remotes:
