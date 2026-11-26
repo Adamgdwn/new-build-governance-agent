@@ -4,7 +4,7 @@ Document ID: STD-ENG-016
 Document type: standards index
 Status: active
 Owner: Project owner or human technical lead
-Last Updated: 2026-11-09
+Last Updated: 2026-11-26
 Audience: coding agents, human coders, reviewers, project owners, and release reviewers
 
 ## Purpose
@@ -45,6 +45,7 @@ Use these when the work touches the matching area:
 | [Risk Classification Standard](risk-classification-standard.md) | Classifying risk tier, sensitive surfaces, or escalation needs. Sole definition of the Low/Medium/High/Critical tiers. |
 | [Security And Secrets Standard](security-and-secrets-standard.md) | Handling secrets, auth, permissions, private data, external credentials, or trust boundaries. |
 | [Testing Standard](testing-standard.md) | Choosing test levels, writing validation evidence, or judging test adequacy. |
+| [Workspace And Client Structure Standard](workspace-and-client-structure-standard.md) | Placing a new build or client: the four homes, client and partner folders, the code layout, the public/private/local remote rule, the scratch mirror, registering new work, and the workspace check. |
 
 ## Build Playbooks
 

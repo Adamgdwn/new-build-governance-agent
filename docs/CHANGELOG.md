@@ -1,10 +1,15 @@
 # Change Log
 
-Last Updated: 2026-11-10
+Last Updated: 2026-11-26
 Status: active
 Owner: Technical Lead
 
 ## Unreleased
+
+- 2026-11-26: Added the Workspace And Client Structure Standard (STD-ENG-026) and the workspace check (Chunk Fifty-Five).
+  - The standard sets where each piece of work lives: documents in synced storage, code under the code root, a scratch mirror for document-folder tasks, and records and links in the owner's records system. It adds client and partner folder shapes, one code layout for every computer, and a remote rule with three tiers: public for sharing, private for sites that deploy from the Git host and client code to be handed over, and local, with Git and the computer's backup, for everything else.
+  - `automation/workspace_check.py` lists every repository on the computer with its branch, remote, uncommitted and unpushed work. It compares them with the owner's private register and reports the differences. It is read-only and never fetches.
+  - New `templates/workspace/` client and partner Start Here templates. The intake process and setup checklist gain placement steps, and the Repository And Naming Standard is reviewed and points to the new standard.
 
 - 2026-11-10: Added the best-practice repository audit (AUD-ENG-015, Chunk Fifty-Four).
   - Capture: the 2026-11-08 research improvements are in this repository's rules and in what new projects receive. Existing projects get almost none of them, and change control would offer most of them the wrong playbook.

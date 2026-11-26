@@ -1,17 +1,19 @@
 # Repository and Naming Standard
 
 Document ID: STD-ENG-017
-Version: 1.0.0
+Version: 1.1.0
 Status: active
 Owner: Technical Lead
 Approver: Project Owner
 Effective Date: 2026-07-10
-Last Reviewed: 2026-07-10
-Next Review: 2026-10-10
+Last Reviewed: 2026-11-26
+Next Review: 2027-05-26
 
 ## Purpose
 
 This standard defines naming conventions and repository structure expectations for consistency across project types.
+
+Where a repository sits on disk, whether it has a remote, and how it matches its business folder are set by the [Workspace And Client Structure Standard](workspace-and-client-structure-standard.md) (STD-ENG-026).
 
 ## Naming Principles
 

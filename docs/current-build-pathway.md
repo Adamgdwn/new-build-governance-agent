@@ -54,7 +54,24 @@ Use second-level Markdown headings for active and planned chunks:
 ## Chunk Two - Short Objective
 ```
 
-## Chunk Fifty-Three - The Env Sync Writer Finds Keys The Way The Reader Does
+## Chunk Fifty-Five - Workspace And Client Structure Standard
+
+Status: complete · Completion target: Task complete · Budget class: Medium
+
+Timestamp: 2026-11-26T15:19:33-06:00
+
+Source: owner request, 2026-11-26: one folder, naming and build structure on every computer, continuing what this repository started. The owner's private three-computer audit found the gaps: STD-ENG-017 says what goes inside a repository, but not where it sits, whether it gets a remote, where scratch goes or how new work is registered.
+
+Result:
+
+- New STD-ENG-026, `docs/standards/workspace-and-client-structure-standard.md`: the four homes, the scratch mirror, rules by business, the public/private/local remote rule (owner decision 2026-11-26: the Git host is for sharing, private only for deploying sites and client handovers), client and partner folder shapes, the code layout, registering new work, and the workspace check. General rules only, because this repository is public.
+- New `automation/workspace_check.py` with nine tests: lists every repository under the code root with branch, remote, uncommitted and unpushed counts, and compares with a private TOML register (`not-in-register`, `missing-on-disk`, `missing-remote`, `unexpected-remote`, `uncommitted`, `unpushed`, `git-in-synced-folder`, `unreadable`). Read-only; never fetches. Skips generated folders, symbolic links and Windows junctions.
+- New `templates/workspace/` client and partner Start Here templates. Not part of the project scaffold.
+- PRC-ENG-001 gains placement steps and a final workspace-check step; the setup checklist gains a placement section. STD-ENG-017 is reviewed (its review date had passed) and points to STD-ENG-026. Standards index and context map list the new standard.
+
+Validation: see the Recent Completed Work row.
+
+Not done: the scaffold and GUI do not yet ask for a tier or create the client folder; the check does not read Git-host visibility (it would need the network). Both are candidates if the owner asks.
 
 Status: ready · Completion target: Task complete · Budget class: Small
 
@@ -736,6 +753,7 @@ Stop condition: stop before any risk-tier/governance-level decision, dependency 
 | Chunk Fifty-One - Tests For The Master Env Commands | complete | 2026-11-09T21:41:21-06:00 | 19 new tests take `master_env.py` from 36% to 99% covered, with temporary files only. Fix: `set` refuses a value with a line break, which used to read back as a blank key that `missing` printed. An env writer bug found here is ready as Chunk Fifty-Two. Coverage floor 41 to 43. |
 | Chunk Fifty-Two - The Env Writer Finds Keys The Way The Reader Does | complete | 2026-11-10T18:26:14-06:00 | `update_env_values` finds a key's line the way `parse_env_file` reads it (`export`, indented, `KEY = v`) and keeps the text before `=`, so `set` and `merge` without `--overwrite` no longer append a second line that wins. Four tests failed first. `env_sync`'s own writer has the same mismatch with `--overwrite`; ready as Chunk Fifty-Three. Floor stays 43. |
 | Chunk Fifty-Four - Best-Practice Repository Audit | complete | 2026-11-10T22:16:51-06:00 | AUD-ENG-015: the 2026-11-08 improvements are captured in this repository and new projects, not existing ones. Not yet a best-practice repository for building: good advice, but new projects get no tests, CI or lint, and a gate that only checks files exist. Closed as a record; recommendations not adopted (owner decision). |
+| Chunk Fifty-Five - Workspace And Client Structure Standard | complete | 2026-11-26T15:19:33-06:00 | STD-ENG-026, `automation/workspace_check.py` (9 tests), client and partner Start Here templates, placement steps in intake and the setup checklist, STD-ENG-017 reviewed. Windows gate passed (231 tests); a read-only trial on the owner's code root listed 47 repositories in about 8 seconds. |
 
 Full history: `docs/archive/pathway-history.md`
 

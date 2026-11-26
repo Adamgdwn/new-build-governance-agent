@@ -1,9 +1,9 @@
 # Carry-Forward Flags
 
-Last Updated: 2026-11-10
+Last Updated: 2026-11-26
 Status: open items present
 
-Closed, 2026-11-10 (owner decision): the 2026-11-08 revision set is implemented, and AUD-ENG-015 is a record only, with its recommendations not adopted. No chunk is queued. The `env_sync` writer fix stays written up as Chunk Fifty-Three at `docs/current-build-pathway.md:57-91`, to run only if the owner asks for it.
+2026-11-26: Chunk Fifty-Five added STD-ENG-026 and the workspace check (`docs/current-build-pathway.md`, Chunk Fifty-Five). No chunk is queued. Closed, 2026-11-10 (owner decision): the 2026-11-08 revision set is implemented, and AUD-ENG-015 is a record only, with its recommendations not adopted. The `env_sync` writer fix stays written up as Chunk Fifty-Three at `docs/current-build-pathway.md:57-91`, to run only if the owner asks for it.
 
 Keep this file short: one or two lines per flag, pointing to where the detail lives. Refresh the next-chunk line at every close-out. Clear a flag when it is resolved or handed off.
 

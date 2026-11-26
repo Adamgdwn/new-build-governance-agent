@@ -540,6 +540,17 @@ python3 automation/promotion_execute.py --plan data/new-build-governance-agent/e
 
 ---
 
+## workspace_check.py — Workspace check
+
+Lists every Git repository under the code root with its branch, remote, uncommitted files and unpushed commits. Given the owner's private register (a small TOML file kept outside this repository), it reports repositories missing from the register or from the computer, remotes that do not match the repository's tier, and any repository inside synced document storage. Read-only; it never fetches. Exit code 0 means no differences, 1 means differences, 2 means it could not run. Rules: `docs/standards/workspace-and-client-structure-standard.md` (STD-ENG-026).
+
+```bash
+python3 automation/workspace_check.py --register /path/to/private/register.toml
+python3 automation/workspace_check.py --root ~/code --json
+```
+
+---
+
 ## Recommended additions (future)
 
 - Schema validation for `project-control.yaml`

@@ -1,7 +1,7 @@
 # Context Map
 
 Document type: project context routing map
-Last Updated: 2026-11-09
+Last Updated: 2026-11-26
 Status: active
 Owner: Technical Lead
 Audience: coding agents, human coders, reviewers, and project owners
@@ -39,6 +39,7 @@ Keep these files compact. They should route to durable docs, not duplicate them.
 | Completion labels, Definition of Shipped, release evidence, or finish reports | `docs/standards/ship-ready-engineering-standard.md` |
 | Architecture decisions or system shape | `docs/architecture.md` and relevant ADRs |
 | Domain terms or naming | `docs/domain-language.md` |
+| Where a build or client lives, folder layout across computers, whether a repository gets a remote, or the workspace check | `docs/standards/workspace-and-client-structure-standard.md` |
 | Repository storage, `.gitignore`, Git LFS, Actions workflows, artifacts, caches, Packages, releases, runners, or GitHub billing | `docs/standards/github-resource-efficiency-standard.md` |
 | Deployment, release, rollback, or environment changes | `docs/deployment-guide.md`, `docs/runbook.md`, and release standards |
 | Agent autonomy, tools, prompts, models, or permissions | `docs/agent-inventory.md`, `docs/model-registry.md`, `docs/prompt-register.md`, and `docs/tool-permission-matrix.md` |
